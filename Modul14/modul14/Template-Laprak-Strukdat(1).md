@@ -447,37 +447,7 @@ int main()
 
 Pada guided ketiga, program utama membuat enam node A sampai F kemudian menghubungkannya menjadi graph tidak berarah. Program menampilkan adjacency list, menjalankan BFS dan DFS dari node A, lalu menghapus node E beserta hubungan yang terkait. Setelah penghapusan, adjacency list dan hasil traversal ditampilkan kembali untuk memastikan node E sudah tidak ada.
 
-#### Hasil pengujian Guided
 
-```text
-=== REPRESENTASI ADJACENCY LIST ===
-Node A terhubung ke: D B 
-Node B terhubung ke: E C A 
-Node C terhubung ke: F E D B 
-Node D terhubung ke: C A 
-Node E terhubung ke: F C B 
-Node F terhubung ke: E C 
-
-=== HASIL TRAVERSAL ==
-BFS Traversal: A - D - B - C - E - F - 
-DFS Traversal: A - B - C - D - E - F - 
-
-=== HAPUS NODE E ===
-Node E berhasil terhapus
-
-=== REPRESENTASI ADJACENCY LIST ===
-Node A terhubung ke: D B 
-Node B terhubung ke: C A 
-Node C terhubung ke: F D B 
-Node D terhubung ke: C A 
-Node F terhubung ke: C 
-
-=== HASIL TRAVERSAL ===
-BFS Traversal: A - D - B - C - F - 
-DFS Traversal: A - B - C - D - F -
-```
-
-![Visualisasi hasil eksekusi program guided](output_guided/output.png)
 
 Berdasarkan output tersebut, BFS awal menghasilkan A–D–B–C–E–F dan DFS menghasilkan A–B–C–D–E–F. Setelah node E berhasil dihapus, BFS menghasilkan A–D–B–C–F, sedangkan DFS menghasilkan A–B–C–D–F. Hal ini menunjukkan bahwa penghapusan E pada kasus uji menghilangkan node tersebut dan semua edge yang terkait.
 
